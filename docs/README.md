@@ -12,6 +12,7 @@ Londry is a laundry app for the Roudhotul Jannah Islamic boarding school. Studen
 ## Try it
 
 - There is no public demo or download yet.
+- Watch the [demo video](../assets/demo.mp4).
 - See the screenshots in the [README](../README.md).
 
 ## Features

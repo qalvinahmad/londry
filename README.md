@@ -37,4 +37,6 @@ React, TypeScript, Vite, Supabase, PostgreSQL, face-api.js.
 
 The code is in a private repository.
 
+[Watch the demo video](assets/demo.mp4). It uses sample data.
+
 <p align="center"><img src="assets/source/private-repo.png" width="760" alt="Private repository on GitHub" /><br><sub>The private repository on GitHub.</sub></p>
